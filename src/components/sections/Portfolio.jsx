@@ -1,19 +1,17 @@
-import React from 'react'
+import React from "react";
+import PortfoloCard from "../Ui/PortfolioCard";
 
 export default function Portfolio() {
   return (
     <div>
-        <h1>case </h1>
-        <p>something</p>
-    <div>
-        <img src="" alt="" />
-        <span></span>
-        <span></span>
+      <div className="text-center">
+        <h1 className="text-4xl  lg:text-[48px] font-bold  space-y-2 ">
+          Case Studies
+        </h1>
+        <p className="text-base">See the designs that delivered results</p>
+      </div>
+      <PortfoloCard></PortfoloCard>
+      <button>btn</button>
     </div>
-
-    <button></button>
-
-
-    </div>
-  )
+  );
 }

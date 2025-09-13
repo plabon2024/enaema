@@ -1,5 +1,7 @@
 "use client";
 
+import { motion } from "framer-motion";
+
 export default function ImageMarquee() {
   const images = [
     "/assets/images/1.png",
@@ -11,7 +13,7 @@ export default function ImageMarquee() {
 
   return (
     <div className="overflow-hidden relative">
-      {/* Gradient overlay */}
+      {/* Gradient Overlay */}
       <div
         className="absolute inset-0 z-20 pointer-events-none"
         style={{
@@ -25,39 +27,27 @@ export default function ImageMarquee() {
         }}
       ></div>
 
-      {/* Marquee */}
-      <div className="flex animate-marquee gap-4">
+      {/* Marquee Animation */}
+      <motion.div
+        className="flex gap-4"
+        animate={{ x: ["0%", "-50%"] }}
+        transition={{
+          repeat: Infinity,
+          duration: 10,
+          ease: "linear",
+        }}
+        style={{ width: "max-content" }}
+      >
         {images.concat(images).map((src, i) => (
-          <img
+          <motion.img
             key={i}
             src={src}
             alt={`marquee-${i}`}
             className="h-60 md:h-[470px] object-cover rounded-lg flex-shrink-0"
+            transition={{ type: "spring", stiffness: 300 }}
           />
         ))}
-      </div>
-
-      <style jsx>{`
-        @keyframes marquee {
-          0% {
-            transform: translateX(0);
-          }
-          1% {
-            transform: translateX(0); /* First frame instant */
-          }
-          100% {
-            transform: translateX(-50%);
-          }
-        }
-
-        .animate-marquee {
-          display: flex;
-          width: max-content;
-          animation: marquee 10s linear infinite;
-          animation-delay: 0.1s; /* small delay before scrolling */
-          animation-timing-function: linear;
-        }
-      `}</style>
+      </motion.div>
     </div>
   );
 }
