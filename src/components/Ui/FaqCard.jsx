@@ -1,7 +1,5 @@
-import React from 'react'
+import React from "react";
 
 export default function FaqCard() {
-  return (
-    <div>FaqCard</div>
-  )
+  return <div >card card card</div>;
 }

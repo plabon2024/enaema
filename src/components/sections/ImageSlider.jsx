@@ -44,6 +44,7 @@ export default function ImageMarquee() {
             src={src}
             alt={`marquee-${i}`}
             className="h-60 md:h-[470px] object-cover rounded-lg flex-shrink-0"
+          
             transition={{ type: "spring", stiffness: 300 }}
           />
         ))}
