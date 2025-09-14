@@ -1,12 +1,22 @@
 @import "tailwindcss";
 
-.font-sans {
-  font-family: var(--font-geist-DM_Sans);
-}
-.font-Manrope {
-  font-family: var(--font-geist-Manrope);
+/* bg color  */
+.black-bg{
+  background-color: rgba(10, 15, 13, 1);
 }
 
+/* margin paddin  */
+.margin-around{
+  @apply mx-2 my-16 md:m-16 lg:m-[120px]
+}
+
+/* text line color  */
+.text-line{
+color: rgba(178, 178, 178, 1);
+}
+.text-bold-line{
+color: rgba(31,255,165,1)
+}
 
 /* button  */
 .button:before {
@@ -14,4 +24,7 @@
 }
 .button:after {
   border-radius: inherit;
+}
+.shadow-green1{
+  box-shadow:  0px 12px 32px 0px #2A3C36 ;
 }
