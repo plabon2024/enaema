@@ -67,7 +67,7 @@ const steps = [
 export default function ProcessCard() {
   return (
     <section className=" py-16 px-4">
-      <div className=" mx-auto flex justify-center flex-col lg:flex-row gap-6 ">
+      <div className=" mx-auto flex justify-center items-center flex-col lg:flex-row gap-6 ">
         {steps.map((step, index) => (
           <div
             key={index}

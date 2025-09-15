@@ -7,8 +7,7 @@ import Form from "../Ui/Form";
 
 export default function Hero() {
   return (
-    <div className="mb-32 margin-around ">
-   
+    <div className="mb-32 ">
       <TopLogo></TopLogo>
       <div className="space-y-9 md:space-y-12">
         <div className=" lg:px-[120px] text-center space-y-6">

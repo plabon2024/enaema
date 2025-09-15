@@ -1,5 +1,6 @@
 import React from "react";
 import Button from "./Button";
+import Button2 from "./Button2";
 
 export default function PricingCard() {
   const pricingPlans = [
@@ -13,7 +14,7 @@ export default function PricingCard() {
         "5-Day Delivery",
         "Basic Support",
       ],
-      cta: "Start my project →",
+      cta: "Start my project ",
     },
     {
       name: "Standard",
@@ -26,7 +27,7 @@ export default function PricingCard() {
         "Free Consultation Call",
         "Priority Support",
       ],
-      cta: "Start my project →",
+      cta: "Start my project ",
       popular: true,
     },
     {
@@ -40,13 +41,13 @@ export default function PricingCard() {
         "6 Months Free Support",
         "Performance Optimization",
       ],
-      cta: "Start my project →",
+      cta: "Start my project ",
     },
   ];
 
   return (
     <>
-      <div className="flex justify-between">
+      <div className="flex flex-col lg:flex-row gap-6 lg:gap-12  items-center mx-auto justify-center">
         {pricingPlans.map((plan) => (
           <div
             key={plan.name}
@@ -79,22 +80,15 @@ export default function PricingCard() {
                 </li>
               ))}
             </ul>
-              {plan.popular ? (
+            {plan.popular ? (
               <Button>
                 <span>{plan.cta}</span>
               </Button>
             ) : (
               <>
-                {" "}
-                <button
-                  className={`w-full py-4 rounded-xl text-lg font-semibold flex justify-center items-center gap-2
-                ${
-                  plan.popular
-                    ? "bg-green-400 text-black shadow-lg hover:bg-green-500"
-                    : "bg-green-900 text-green-300 hover:bg-green-800"
-                }
-                transition-all`}
-                >{plan.cta}</button>
+                <Button2>
+                  <span>{plan.cta}</span>
+                </Button2>
               </>
             )}
           </div>
