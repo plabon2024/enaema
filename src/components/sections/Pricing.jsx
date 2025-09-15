@@ -1,5 +1,6 @@
 import React from "react";
 import PricingCard from "../Ui/PricingCard";
+import Button from "../Ui/Button";
 
 export default function Pricing() {
   return (
@@ -46,7 +47,9 @@ export default function Pricing() {
             Get 10% OFF + Free Hosting Setup when you book this week.
           </p>
         </div>
-        <button>cta</button>
+        <div className="w-[266px] mx-auto">
+          <Button><span>Claim my 10% discount</span></Button>
+        </div>
       </div>
     </div>
   );

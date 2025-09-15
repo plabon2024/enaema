@@ -17,9 +17,12 @@ export default function page() {
       <WhyChooseUs></WhyChooseUs>
       <Portfolio></Portfolio>
       <Pricing></Pricing>
+      <div className="bg-gradient-to-br from-[rgb(21,30,27)] via-black to-[rgb(21,30,27)]">
+
       <Process></Process>
       <Reviews></Reviews>
       <Faq></Faq>
+      </div>
       <FinalCall></FinalCall>
       <Footer></Footer>
     </div>

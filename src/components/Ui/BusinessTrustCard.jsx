@@ -1,6 +1,4 @@
-import { Grid } from "@radix-ui/themes";
 import Image from "next/image";
-import React from "react";
 
 export default function BusinessTrustCard({ features }) {
   return (
@@ -9,13 +7,10 @@ export default function BusinessTrustCard({ features }) {
         {features.map((feature, index) => (
           <div
             key={index}
-            className="relative w-full h-auto md:w-[200px] md:h-[264px] lg:w-[376px] lg:h-[204px] border border-transparent hover:border-lime-500 bg-[rgb(21,30,27)] text-white text-start p-6 
-        shadow-black  shadow-2xl overflow-hidden transition-all duration-300 rounded-lg
-          before:absolute before:content-[''] before:w-80 before:h-80 before:rounded-full 
-          before:opacity-0 before:blur-3xl before:bg-green-200 
-          before:transition-opacity before:duration-300 before:ease-in-out
-          before:-bottom-48 before:left-1/2 before:-translate-x-1/2
-          hover:before:opacity-20"
+            className="relative w-full h-auto md:w-[200px] md:h-[264px] lg:w-[376px] 
+            lg:h-[204px] border border-transparent hover:border-[#1FFFA5] bg-[rgb(21,30,27)] text-white text-start p-6
+           hover:bg-[radial-gradient(51.72%_51.72%_at_50%_92.16%,_rgba(31,255,165,0.2)_0%,_rgba(31,255,165,0.02)_100%)] transition-all duration-300 rounded-lg
+      "
           >
             {/* Icon */}
             <div className="flex items-center mb-6 relative z-10">
