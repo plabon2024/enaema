@@ -4,7 +4,7 @@ const Button2 = ({ children }) => {
   return (
     <div className="flex justify-center items-center gap-12  ">
       <button
-        className="
+        className="cursor-pointer
       relative group rounded-lg hover:rounded-2xl  button 
       bg-[#003D25]
      px-8 py-4 h-[50px] md:h-[54px] w-full

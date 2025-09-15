@@ -81,16 +81,16 @@ export default function WhyChooseUs() {
       <motion.h1
         variants={variants}
         transition={{ duration: 0.8 , ease: "easeOut" }}
-        className="text-4xl lg:text-[48px] font-bold text-center space-y-2"
+        className="text-4xl lg:text-[48px] font-medium text-center space-y-2 text-white-line"
       >
-        Why Businesses <span>Trust Us</span> With Their Designs
+        Why Businesses <span className="text-bold-line">Trust Us</span> With Their Designs
       </motion.h1>
 
       {/* Subtitle */}
       <motion.p
         variants={variants}
         transition={{ duration: 0.8, delay: 0.1, ease: "easeOut" }}
-        className="text-base"
+        className="text-base text-line"
       >
         We combine proven conversion frameworks with agency-level design to
         deliver results that matter.

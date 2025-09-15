@@ -2,9 +2,9 @@ import React from "react";
 
 const Button = ({ children }) => {
   return (
-    <div className="flex justify-center items-center gap-12  ">
+    <div className="flex justify-center items-center gap-12 cursor-pointer ">
       <button
-        className="
+        className="cursor-pointer
       relative group rounded-lg hover:rounded-2xl  button 
       bg-[rgba(31,255,165,1))]
      px-8 py-4 h-[50px] md:h-[54px] w-full

@@ -86,10 +86,10 @@ export default function ProcessCard() {
             </div>
 
             {/* Title */}
-            <h3 className="text-white text-lg font-semibold">{step.title}</h3>
+            <h3 className="text-white-line text-lg font-semibold">{step.title}</h3>
 
             {/* Description */}
-            <p className="text-gray-400 text-sm mt-2">{step.description}</p>
+            <p className="text-line text-sm mt-2">{step.description}</p>
           </div>
         ))}
       </div>

@@ -35,10 +35,10 @@ export default function Hero() {
           </div>
 
           <div className="space-y-4">
-            <h1 className="text-4xl md:text-[64px] lg:text-[72px] font-bold text-center ">
-              Strategic Landing Pages That Convert From Just <span>$200</span>
+            <h1 className="text-4xl md:text-[64px] lg:text-[72px] font-bold text-center text-white-line">
+              Strategic Landing Pages That Convert From Just <span className="text-bold-line">$200</span>
             </h1>
-            <p>
+            <p className="text-base text-line">
               Stop wasting traffic on generic pages. We deliver premium,
               conversion-focused landing pages designed, developed, and launched
               in just 5 days.

@@ -65,18 +65,18 @@ export default function PricingCard() {
               </span>
             )}
             <div className="flex justify-between items-center mb-2">
-              <h3 className="text-2xl font-bold text-white">{plan.name}</h3>
-              <span className="text-2xl font-bold text-green-400">
+              <h3 className="text-2xl font-bold text-white-line">{plan.name}</h3>
+              <span className="text-2xl font-bold text-bold-line">
                 {plan.price}
               </span>
             </div>
-            <p className="mb-6 text-gray-200">{plan.description}</p>
+            <p className="mb-6 text-line">{plan.description}</p>
             <hr className="border-gray-800 mb-6" />
             <ul className="mb-8 space-y-3">
               {plan.features.map((feature, i) => (
-                <li key={i} className="flex items-center gap-2 text-green-200">
-                  <span className="inline-block w-2 h-2 bg-green-400 rounded-full"></span>
-                  <span className="text-gray-300">{feature}</span>
+                <li key={i} className="flex items-center gap-2 text-line">
+                  <span className="inline-block w-2 h-2 bg-[rgba(31,255,165,1)] rounded-full"></span>
+                  <span className="text-line">{feature}</span>
                 </li>
               ))}
             </ul>

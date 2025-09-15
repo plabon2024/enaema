@@ -6,10 +6,10 @@ export default function Portfolio() {
   return (
     <div className="text-center py-[120px] space-y-12 ">
       <div >
-        <h1 className="text-4xl  lg:text-[48px] font-bold  space-y-2 ">
+        <h1 className="text-4xl  lg:text-[48px] font-medium text-white-line  space-y-2 ">
           Case Studies
         </h1>
-        <p className="text-base">See the designs that delivered results</p>
+        <p className="text-base text-line">See the designs that delivered results</p>
       </div>
       <PortfoloCard></PortfoloCard>
       <div className="w-[393px] md:w-[244px] mx-auto">

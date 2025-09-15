@@ -6,10 +6,10 @@ export default function Pricing() {
   return (
     <div className="mx-2 my-16 md:m-16 lg:m-[120px] space-y-12">
       <div className="text-start space-y-2">
-        <h1 className="text-4xl  lg:text-[48px] font-bold  space-y-2 ">
-          Simple, Transparent Pricing — <span>Choose Your Plan</span>
+        <h1 className="text-4xl  lg:text-[48px] font-medium text-white-line  space-y-2 ">
+          Simple, Transparent Pricing — <span className="text-bold-line">Choose Your Plan</span>
         </h1>
-        <p className="text-base">
+        <p className="text-base text-line">
           No hidden fees, no surprises. Just premium landing pages at unbeatable
           prices.
         </p>
@@ -30,8 +30,8 @@ export default function Pricing() {
           />
         </svg>
         <div>
-          <h3 className="text-2xl">Limited Availability</h3>
-          <p className="text-sm">
+          <h3 className="text-2xl font-bold text-white-line">Limited Availability</h3>
+          <p className="text-sm text-line">
             We only onboard 5 new clients per month. 2 spots left for this month
             — secure yours today.
           </p>
@@ -40,10 +40,10 @@ export default function Pricing() {
 
       <div className="bg-[rgb(21,30,27)] text-center rounded-lg  py-12 space-y-12">
         <div className="space-y-2">
-          <h1 className="text-2xl md:text-4xl lg:text-5xl">
+          <h1 className="text-2xl md:text-4xl lg:text-5xl text-white-line font-medium">
             Special Offer For Early Clients
           </h1>
-          <p className="text-sm md:text-base">
+          <p className="text-sm md:text-base text-line">
             Get 10% OFF + Free Hosting Setup when you book this week.
           </p>
         </div>
